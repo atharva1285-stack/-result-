@@ -1,0 +1,1 @@
+ an example for your application that you need to download to your application folder to use your own file manager and file name for your applications and your applications to download it to the server 
